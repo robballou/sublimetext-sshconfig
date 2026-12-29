@@ -412,3 +412,31 @@ Match Invalid-User
 #^^^^^^^^^^^^^^^^^^^^^^^ meta.block.match.sshd_config
 #   ^^^^^^^^^^^^^^^^ meta.mapping.key.sshd_config keyword.other.sshd_config
 #                    ^^^ meta.mapping.value.ssh.common invalid.illegal.sshd_config
+
+Match User values
+    PasswordAuthentication no # comment
+#   ^^^^^^^^^^^^^^^^^^^^^^ meta.mapping.key.sshd_config keyword.other.sshd_config
+#                          ^^ meta.mapping.value.ssh.common constant.language.boolean.false.ssh.common
+#                            ^ - comment
+#                             ^ punctuation.definition.comment.ssh.common
+#                             ^^^^^^^^^ comment.line.number-sign.ssh.common - invalid
+    X11Forwarding "no" # comment
+#                 ^^^^ string.quoted.double.ssh.common
+#                      ^^^^^^^^^ comment.line.number-sign.ssh.common - invalid
+    PermitTTY no comment
+#             ^^ constant.language.boolean.false.ssh.common
+#                ^^^^^^^ invalid.illegal.sshd_config
+    PermitTTY "no" comment
+#                  ^^^^^^^ invalid.illegal.ssh.common
+    Compression delayed
+#   ^^^^^^^^^^^ meta.mapping.key.sshd_config keyword.other.sshd_config
+#               ^^^^^^^ meta.mapping.value.ssh.common constant.language.boolean.true.sshd_config
+    Compression foo
+#               ^^^ invalid.illegal.sshd_config
+    PermitUserEnvironment yes
+#   ^^^^^^^^^^^^^^^^^^^^^ meta.mapping.key.sshd_config keyword.other.sshd_config
+#                         ^^^ constant.language.boolean.true.ssh.common
+    PermitUserEnvironment LANG,LC_*
+#                         ^^^^^^^^^ meta.mapping.value.ssh.common - invalid
+#                             ^ punctuation.separator.sequence.ssh.common
+#                                 ^ constant.other.wildcard.asterisk.ssh.common

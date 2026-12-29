@@ -27,6 +27,13 @@ contexts:
           scope: comment.line.number-sign.ssh.common
           pop: true
 
+  # After a value, `#` starts a comment only at the start of a word
+  comments-trailing:
+    - match: \s+((#).*)
+      captures:
+        1: comment.line.number-sign.ssh.common
+        2: punctuation.definition.comment.ssh.common
+
   comments-semicolon:
     - match: ^\s*(;+)
       captures:
@@ -183,7 +190,7 @@ contexts:
       scope: punctuation.definition.string.begin.ssh.common
       push:
         - meta_scope: string.quoted.double.ssh.common
-        - match: (")(?:\s*(\S.*))?
+        - match: (")(?:\s*([^\s#].*))?
           captures:
             1: punctuation.definition.string.end.ssh.common
             2: invalid.illegal.ssh.common
@@ -191,6 +198,7 @@ contexts:
         - match: \n|$
           scope: invalid.illegal.unclosed-string.ssh.common
           pop: 2
+    - include: comments-trailing
     - match: (?=\S)
       push:
         - meta_content_scope: string.unquoted.ssh.common

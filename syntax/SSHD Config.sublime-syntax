@@ -127,6 +127,7 @@ contexts:
     - include: parameter-crypto
     - include: parameter-path-with-tokens
     - include: parameter-routingdomain
+    - include: parameter-compression
     - include: parameter-with-boolean-values
     - include: parameter-generic
 
@@ -243,6 +244,20 @@ contexts:
         - include: numeric-values
       push: possibly-quoted-value
 
+  parameter-compression:
+    - match: ^\s*((?i:Compression))\b\s*(=)?
+      captures:
+        1: meta.mapping.key.sshd_config keyword.other.sshd_config
+        2: keyword.operator.assignment.sshd_config
+      with_prototype:
+        - include: boolean-with-typing
+        # Legacy synonym for "yes"
+        - match: \bdelayed{{break}}
+          scope: constant.language.boolean.true.sshd_config
+        - match: '[^"\s]+'
+          scope: invalid.illegal.sshd_config
+      push: possibly-quoted-value
+
   parameter-with-boolean-values:
     - match: ^\s*({{parameters_boolean}})\s*(=)?
       captures:
@@ -354,7 +369,7 @@ variables:
   parameters_boolean: |-
     \b(?xi:
         AllowAgentForwarding
-      | ChallengeResponseAuthentication | Compression
+      | ChallengeResponseAuthentication
       | ExposeAuthInfo
       | GSSAPIAuthentication | GSSAPICleanupCredentials
       | GSSAPIStrictAcceptorCheck
@@ -364,7 +379,7 @@ variables:
       | KerberosGetAFSToken | KerberosOrLocalPasswd
       | KerberosTicketCleanup
       | PasswordAuthentication | PermitEmptyPasswords | PermitTTY
-      | PermitUserEnvironment | PermitUserRC | PrintLastLog | PrintMotd
+      | PermitUserRC | PrintLastLog | PrintMotd
       | PubkeyAuthentication
       | RefuseConnection
       | StreamLocalBindUnlink | StrictModes
