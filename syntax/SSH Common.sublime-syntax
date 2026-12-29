@@ -211,6 +211,7 @@ contexts:
         - match: '"'
           scope: punctuation.definition.string.end.ssh.common
           pop: 1
+        - include: pop-before-nl
         - include: wildcards
     - match: (?=\S)
       push:
