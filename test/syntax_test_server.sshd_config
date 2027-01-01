@@ -399,6 +399,14 @@ Match User username1,username2 Address *,!192.168.0.0/16 All
 #   ^^^^^^^^^^^^ meta.mapping.key.sshd_config keyword.other.sshd_config
 #                ^^^^^^^^^^^^^^^^^ meta.mapping.value.sshd_config source.shell meta.function-call.identifier.shell meta.command.shell variable.function.shell
 
+# An unclosed string ends with its line
+Match User "alice
+#          ^ punctuation.definition.string.begin.ssh.common
+#           ^^^^^ string.quoted.double.ssh.common
+    PermitTTY no
+#   ^^^^^^^^^ meta.block.match.sshd_config meta.mapping.key.sshd_config keyword.other.sshd_config - string
+#             ^^ meta.mapping.value.ssh.common constant.language.boolean.false.ssh.common - string
+
 Match Invalid-User
 #^^^^^^^^^^^^^^^^^ meta.block.match.sshd_config
 #^^^^ keyword.control.conditional.sshd_config
