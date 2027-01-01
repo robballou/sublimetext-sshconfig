@@ -193,3 +193,41 @@ environment="NAME=value",environment="NAME2=value2" ssh-rsa AAAAB3N21S==
 #                                                 ^ punctuation.definition.string.end.authorized_keys
 #                                                   ^^^^^^^ support.type.key-type
 #                                                           ^^^^^^^^^^^^ variable.other.fingerprint.ssh.common
+from="*.example.net,192.0.2.1",no-pty,command="ls" ssh-rsa AAAAB3N21S== user@example.net
+#^^^ keyword.other.authorized_keys
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^ string.quoted.double.authorized_keys
+#                  ^ punctuation.separator.sequence.ssh.common
+#                             ^ punctuation.separator.sequence.ssh.common - string
+#                              ^^^^^^ keyword.other.authorized_keys
+#                                    ^ punctuation.separator.sequence.ssh.common
+#                                     ^^^^^^^ keyword.other.authorized_keys
+#                                              ^^ source.shell.embedded
+#                                              @@ reference
+#                                                  ^^^^^^^ support.type.key-type
+#                                                                       @@@@@@@@@@@@@@@@ local-definition "Annotation: user@example.net"
+principals="alice,bob",restrict ssh-rsa AAAAB3N21S== user@example.net
+#^^^^^^^^^ keyword.other.authorized_keys
+#          ^^^^^^^^^^^ string.quoted.double.authorized_keys
+#                ^ punctuation.separator.sequence.ssh.common
+#                     ^ punctuation.separator.sequence.ssh.common - string
+#                      ^^^^^^^^ keyword.other.authorized_keys
+#                               ^^^^^^^ support.type.key-type
+#                                                    @@@@@@@@@@@@@@@@ local-definition "Annotation: user@example.net"
+permitopen="localhost:22" ssh-rsa AAAAB3N21S== laptop:2024
+#           ^^^^^^^^^ meta.string.host.authorized_keys
+#                    ^ punctuation.separator.sequence.authorized_keys
+#                     ^^ constant.numeric.port-number.authorized_keys
+#                       ^ punctuation.definition.string.end.authorized_keys
+#                        ^ - meta.string.host
+#                         ^^^^^^^ support.type.key-type
+#                                 ^^^^^^^^^^^^ variable.other.fingerprint.ssh.common
+#                                              ^^^^^^^^^^^ meta.annotation.identifier.ssh.common string.unquoted.ssh.common
+#                                              @@@@@@@@@@@ local-definition "Annotation: laptop:2024"
+# An unclosed string ends with its line
+from="192.0.2.1
+#    ^^^^^^^^^^ string.quoted.double.authorized_keys
+no-pty ssh-rsa AAAAB3N21S== user@example.net
+# <- keyword.other.authorized_keys - string
+#^^^^^ keyword.other.authorized_keys
+#      ^^^^^^^ support.type.key-type
+#                           @@@@@@@@@@@@@@@@ local-definition "Annotation: user@example.net"

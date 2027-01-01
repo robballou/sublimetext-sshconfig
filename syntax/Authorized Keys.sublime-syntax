@@ -36,9 +36,7 @@ contexts:
       captures:
         1: keyword.other.authorized_keys
         2: keyword.operator.assignment.authorized_keys
-      with_prototype:
-        - include: punctuation-comma-sequence
-      push: value-option-body
+      push: value-option-list-body
 
     - match: (tunnel)(=)
       captures:
@@ -79,7 +77,7 @@ contexts:
       with_prototype:
         - include: ipv4
         - include: ipv6-square-bracket
-        - match: (?:([^"]*)(:))?(?:({{zero_to_65535}})|(\*))
+        - match: (?:([^",\s]*)(:))?(?:({{zero_to_65535}})|(\*))
           captures:
             1: meta.string.host.authorized_keys
             2: punctuation.separator.sequence.authorized_keys
@@ -94,10 +92,9 @@ contexts:
         2: keyword.operator.assignment.authorized_keys
       with_prototype:
         - include: operator-exclamation
-        - include: punctuation-comma-sequence
         - include: punctuation-dot-sequence
         - include: wildcards
-      push: value-option-body
+      push: value-option-list-body
 
     - match: (environment)(=)
       captures:
@@ -126,6 +123,20 @@ contexts:
 
   value-option-body:
     - include: strings
+    - include: value-option-end
+
+  # The value is a list: a comma inside the quotes separates its items.
+  # The comma after the quotes separates options and must not match here.
+  value-option-list-body:
+    - match: '"'
+      scope: punctuation.definition.string.begin.authorized_keys
+      push:
+        - meta_scope: string.quoted.double.authorized_keys
+        - include: punctuation-comma-sequence
+        - include: string-body
+    - include: value-option-end
+
+  value-option-end:
     - match: (?=,|\s)
       pop: 1
     - match: .
@@ -137,8 +148,12 @@ contexts:
       scope: punctuation.definition.string.begin.authorized_keys
       push:
         - meta_scope: string.quoted.double.authorized_keys
-        - match: \\"
-          scope: constant.character.escape.authorized_keys
-        - match: '"'
-          scope: punctuation.definition.string.end.authorized_keys
-          pop: 1
+        - include: string-body
+
+  string-body:
+    - match: \\"
+      scope: constant.character.escape.authorized_keys
+    - match: '"'
+      scope: punctuation.definition.string.end.authorized_keys
+      pop: 1
+    - include: pop-before-nl
