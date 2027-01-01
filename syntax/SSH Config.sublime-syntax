@@ -142,6 +142,7 @@ contexts:
     - include: parameter-knownhostscommand
     - include: parameter-remotecommand
     - include: parameter-crypto
+    - include: parameter-pubkeyauthentication
     - include: parameter-with-boolean-values
     - include: parameter-with-boolean-values-plus-ask
     - include: parameter-generic
@@ -343,11 +344,24 @@ contexts:
           escape: (?=$)
           embed: scope:source.shell.embedded.ssh
 
+  parameter-pubkeyauthentication:
+    - match: ^\s*((?i:PubkeyAuthentication))\b[ \t]*(=)?
+      captures:
+        1: meta.mapping.key.ssh_config keyword.other.ssh_config
+        2: keyword.operator.assignment.ssh_config
+      with_prototype:
+        - include: boolean-with-typing
+        - match: \b(?:un|host-)bound{{break}}
+          scope: constant.language.ssh_config
+        - match: '[^"\s]+'
+          scope: invalid.illegal.sshd_config
+      push: possibly-quoted-value
+
   parameter-with-boolean-values:
     - match: |-
         (?xi:
           ^\s*
-          ((?: Pubkey | HostBased | Password | ChallengeResponse
+          ((?: HostBased | Password | ChallengeResponse
             | KbdInteractive | (?:Rhosts)? RSA
             ) Authentication # Auth
           | ForwardX11(?:Trusted)? | ClearAllForwardings

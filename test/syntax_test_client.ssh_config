@@ -712,3 +712,17 @@ Match Host *.example.com Exec "! grep -q -E '^\s*search[ \t]+example\.com' /etc/
 #              ^^ constant.character.escape.ssh_config
 #                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ - constant
 #                                                                                              ^ punctuation.definition.string.end.ssh_config - source.shell
+
+Host values
+#    @@@@@@ local-definition "Alias: values"
+    PubkeyAuthentication no
+#   ^^^^^^^^^^^^^^^^^^^^ meta.mapping.key.ssh_config keyword.other.ssh_config
+#                        ^^ meta.mapping.value.ssh.common constant.language.boolean.false.ssh.common
+    PubkeyAuthentication unbound
+#                        ^^^^^^^ meta.mapping.value.ssh.common constant.language.ssh_config
+    PubkeyAuthentication host-bound # comment
+#                        ^^^^^^^^^^ meta.mapping.value.ssh.common constant.language.ssh_config
+#                                   ^ punctuation.definition.comment.ssh.common
+#                                   ^^^^^^^^^ comment.line.number-sign.ssh.common - invalid
+    PubkeyAuthentication foo
+#                        ^^^ invalid.illegal.sshd_config
