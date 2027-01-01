@@ -63,6 +63,10 @@ key type: sk-ecdsa-sha2-nistp256-cert-v01@openssh.com
 #         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.type.key-type.ssh.crypto
 key type: sk-ecdsa-sha2-nistp256@openssh.com
 #         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.type.key-type.ssh.crypto
+key type: sk-ssh-ed25519-cert-v01@openssh.com
+#         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.type.key-type.ssh.crypto
+key type: sk-ssh-ed25519@openssh.com
+#         ^^^^^^^^^^^^^^^^^^^^^^^^^^ support.type.key-type.ssh.crypto
 key type: spi-sign-rsa
 #         ^^^^^^^^^^^^ support.type.key-type.ssh.crypto
 key type: ssh-ed25519
@@ -85,12 +89,22 @@ key type: ssh-mldsa-87
 #         ^^^^^^^^^^^^ support.type.key-type.ssh.crypto
 key type: ssh-mldsa44
 #         ^^^^^^^^^^^ support.type.key-type.ssh.crypto
+key type: ssh-mldsa44-ed25519
+#         ^^^^^^^^^^^^^^^^^^^ support.type.key-type.ssh.crypto
+key type: ssh-mldsa44-ed25519-cert
+#         ^^^^^^^^^^^^^^^^^^^^^^^^ support.type.key-type.ssh.crypto
+key type: ssh-mldsa44-ed25519-cert-v01@openssh.com
+#         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.type.key-type.ssh.crypto
 key type: ssh-mldsa44-ed25519@openssh.com
 #         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.type.key-type.ssh.crypto
 key type: ssh-mldsa65
 #         ^^^^^^^^^^^ support.type.key-type.ssh.crypto
 key type: ssh-mldsa87
 #         ^^^^^^^^^^^ support.type.key-type.ssh.crypto
+key type: ssh-mldsa87-p384
+#         ^^^^^^^^^^^^^^^^ support.type.key-type.ssh.crypto
+key type: ssh-mldsa87-p384-cert
+#         ^^^^^^^^^^^^^^^^^^^^^ support.type.key-type.ssh.crypto
 key type: ssh-rsa
 #         ^^^^^^^ support.type.key-type.ssh.crypto
 key type: ssh-rsa-sha2-256
@@ -579,6 +593,8 @@ kex: sm2kep-sha2-nistp256
 #    ^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
 kex: sntrup4591761x25519-sha512@tinyssh.org
 #    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
+kex: sntrup761x25519-sha512
+#    ^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
 kex: sntrup761x25519-sha512@openssh.com
 #    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
 kex: x25519-kyber-512r3-sha256-d00@amazon.com

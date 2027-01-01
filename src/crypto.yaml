@@ -48,6 +48,8 @@ key-types:
       - rsa-sha2-512-cert-v01@openssh.com
       - sk-ecdsa-sha2-nistp256-cert-v01@openssh.com
       - sk-ecdsa-sha2-nistp256@openssh.com
+      - sk-ssh-ed25519-cert-v01@openssh.com
+      - sk-ssh-ed25519@openssh.com
       - spi-sign-rsa
       - ssh-ed25519
       - ssh-ed25519-cert-v01@openssh.com
@@ -59,9 +61,14 @@ key-types:
       - ssh-mldsa-65
       - ssh-mldsa-87
       - ssh-mldsa44
+      - ssh-mldsa44-ed25519
+      - ssh-mldsa44-ed25519-cert
+      - ssh-mldsa44-ed25519-cert-v01@openssh.com
       - ssh-mldsa44-ed25519@openssh.com
       - ssh-mldsa65
       - ssh-mldsa87
+      - ssh-mldsa87-p384
+      - ssh-mldsa87-p384-cert
       - ssh-rsa
       - ssh-rsa-sha2-256
       - ssh-rsa-sha2-512
@@ -343,6 +350,7 @@ kex-algorithms:
       - rsa2048-sha256
       - sm2kep-sha2-nistp256
       - sntrup4591761x25519-sha512@tinyssh.org
+      - sntrup761x25519-sha512
       - sntrup761x25519-sha512@openssh.com
       - x25519-kyber-512r3-sha256-d00@amazon.com
       - x25519-kyber512-sha512@aws.amazon.com

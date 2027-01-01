@@ -302,6 +302,26 @@
             ]
         },
         {
+            "trigger": "sk-ssh-ed25519-cert-v01@openssh.com",
+            "contents": "sk-ssh-ed25519-cert-v01@openssh.com",
+            "annotation": "key type",
+            "kind": [
+                "type",
+                "k",
+                "Key type"
+            ]
+        },
+        {
+            "trigger": "sk-ssh-ed25519@openssh.com",
+            "contents": "sk-ssh-ed25519@openssh.com",
+            "annotation": "key type",
+            "kind": [
+                "type",
+                "k",
+                "Key type"
+            ]
+        },
+        {
             "trigger": "spi-sign-rsa",
             "contents": "spi-sign-rsa",
             "annotation": "key type",
@@ -412,6 +432,36 @@
             ]
         },
         {
+            "trigger": "ssh-mldsa44-ed25519",
+            "contents": "ssh-mldsa44-ed25519",
+            "annotation": "key type",
+            "kind": [
+                "type",
+                "k",
+                "Key type"
+            ]
+        },
+        {
+            "trigger": "ssh-mldsa44-ed25519-cert",
+            "contents": "ssh-mldsa44-ed25519-cert",
+            "annotation": "key type",
+            "kind": [
+                "type",
+                "k",
+                "Key type"
+            ]
+        },
+        {
+            "trigger": "ssh-mldsa44-ed25519-cert-v01@openssh.com",
+            "contents": "ssh-mldsa44-ed25519-cert-v01@openssh.com",
+            "annotation": "key type",
+            "kind": [
+                "type",
+                "k",
+                "Key type"
+            ]
+        },
+        {
             "trigger": "ssh-mldsa44-ed25519@openssh.com",
             "contents": "ssh-mldsa44-ed25519@openssh.com",
             "annotation": "key type",
@@ -434,6 +484,26 @@
         {
             "trigger": "ssh-mldsa87",
             "contents": "ssh-mldsa87",
+            "annotation": "key type",
+            "kind": [
+                "type",
+                "k",
+                "Key type"
+            ]
+        },
+        {
+            "trigger": "ssh-mldsa87-p384",
+            "contents": "ssh-mldsa87-p384",
+            "annotation": "key type",
+            "kind": [
+                "type",
+                "k",
+                "Key type"
+            ]
+        },
+        {
+            "trigger": "ssh-mldsa87-p384-cert",
+            "contents": "ssh-mldsa87-p384-cert",
             "annotation": "key type",
             "kind": [
                 "type",

@@ -154,6 +154,7 @@ variables:
       x25519\-kyber512\-sha512@aws\.amazon\.com
     | x25519\-kyber\-512r3\-sha256\-d00@amazon\.com
     | sntrup761x25519\-sha512@openssh\.com
+    | sntrup761x25519\-sha512
     | sntrup4591761x25519\-sha512@tinyssh\.org
     | sm2kep\-sha2\-nistp256
     | rsa2048\-sha256
@@ -302,9 +303,14 @@ variables:
     | ssh\-rsa\-sha2\-512
     | ssh\-rsa\-sha2\-256
     | ssh\-rsa
+    | ssh\-mldsa87\-p384\-cert
+    | ssh\-mldsa87\-p384
     | ssh\-mldsa87
     | ssh\-mldsa65
     | ssh\-mldsa44\-ed25519@openssh\.com
+    | ssh\-mldsa44\-ed25519\-cert\-v01@openssh\.com
+    | ssh\-mldsa44\-ed25519\-cert
+    | ssh\-mldsa44\-ed25519
     | ssh\-mldsa44
     | ssh\-mldsa\-87
     | ssh\-mldsa\-65
@@ -316,6 +322,8 @@ variables:
     | ssh\-ed25519\-cert\-v01@openssh\.com
     | ssh\-ed25519
     | spi\-sign\-rsa
+    | sk\-ssh\-ed25519@openssh\.com
+    | sk\-ssh\-ed25519\-cert\-v01@openssh\.com
     | sk\-ecdsa\-sha2\-nistp256@openssh\.com
     | sk\-ecdsa\-sha2\-nistp256\-cert\-v01@openssh\.com
     | rsa\-sha2\-512\-cert\-v01@openssh\.com

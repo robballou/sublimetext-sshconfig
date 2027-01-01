@@ -932,6 +932,16 @@
             ]
         },
         {
+            "trigger": "sntrup761x25519-sha512",
+            "contents": "sntrup761x25519-sha512",
+            "annotation": "kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ]
+        },
+        {
             "trigger": "sntrup761x25519-sha512@openssh.com",
             "contents": "sntrup761x25519-sha512@openssh.com",
             "annotation": "kex",
