@@ -48,6 +48,7 @@ key-types:
       - rsa-sha2-512-cert-v01@openssh.com
       - sk-ecdsa-sha2-nistp256-cert-v01@openssh.com
       - sk-ecdsa-sha2-nistp256@openssh.com
+      - sk-ecdsa-sha2-nistp384@openssh.com
       - sk-ssh-ed25519-cert-v01@openssh.com
       - sk-ssh-ed25519@openssh.com
       - spi-sign-rsa
@@ -262,30 +263,6 @@ kex-algorithms:
       - curve25519-sha256@libssh.org
       - curve448-sha512
       - curve448-sha512@libssh.org
-      - diffie-hellman-group-exchange-sha224@ssh.com
-      - diffie-hellman-group-exchange-sha256
-      - diffie-hellman-group-exchange-sha256
-      - diffie-hellman-group-exchange-sha256@ssh.com
-      - diffie-hellman-group-exchange-sha256@ssh.com
-      - diffie-hellman-group-exchange-sha384@ssh.com
-      - diffie-hellman-group-exchange-sha512@ssh.com
-      - diffie-hellman-group-exchange-sha512@ssh.com
-      - diffie-hellman-group1-sha256
-      - diffie-hellman-group14-sha224@ssh.com
-      - diffie-hellman-group14-sha256
-      - diffie-hellman-group14-sha256@ssh.com
-      - diffie-hellman-group15-sha256
-      - diffie-hellman-group15-sha256@ssh.com
-      - diffie-hellman-group15-sha384@ssh.com
-      - diffie-hellman-group15-sha512
-      - diffie-hellman-group16-sha256
-      - diffie-hellman-group16-sha384@ssh.com
-      - diffie-hellman-group16-sha512
-      - diffie-hellman-group16-sha512@ssh.com
-      - diffie-hellman-group17-sha512
-      - diffie-hellman-group18-sha512
-      - diffie-hellman-group18-sha512@ssh.com
-      - diffie-hellman_group17-sha512
       - ecdh-nistp256-kyber-512r3-sha256-d00@openquantumsafe.org
       - ecdh-nistp384-kyber-768r3-sha384-d00@openquantumsafe.org
       - ecdh-nistp521-kyber-1024r3-sha512-d00@openquantumsafe.org
@@ -358,8 +335,32 @@ kex-algorithms:
     scope: invalid.deprecated.kex-algorithm.ssh.crypto
     items:
       - diffie-hellman-group-exchange-sha1
+      - diffie-hellman-group-exchange-sha224@ssh.com
+      - diffie-hellman-group-exchange-sha256
+      - diffie-hellman-group-exchange-sha256
+      - diffie-hellman-group-exchange-sha256@ssh.com
+      - diffie-hellman-group-exchange-sha256@ssh.com
+      - diffie-hellman-group-exchange-sha384@ssh.com
+      - diffie-hellman-group-exchange-sha512@ssh.com
+      - diffie-hellman-group-exchange-sha512@ssh.com
       - diffie-hellman-group1-sha1
+      - diffie-hellman-group1-sha256
       - diffie-hellman-group14-sha1
+      - diffie-hellman-group14-sha224@ssh.com
+      - diffie-hellman-group14-sha256
+      - diffie-hellman-group14-sha256@ssh.com
+      - diffie-hellman-group15-sha256
+      - diffie-hellman-group15-sha256@ssh.com
+      - diffie-hellman-group15-sha384@ssh.com
+      - diffie-hellman-group15-sha512
+      - diffie-hellman-group16-sha256
+      - diffie-hellman-group16-sha384@ssh.com
+      - diffie-hellman-group16-sha512
+      - diffie-hellman-group16-sha512@ssh.com
+      - diffie-hellman-group17-sha512
+      - diffie-hellman-group18-sha512
+      - diffie-hellman-group18-sha512@ssh.com
+      - diffie-hellman_group17-sha512
       - ecdh-sha2-1.2.840.10045.3.1.1
       - ecdh-sha2-1.3.132.0.1
       - ecdh-sha2-1.3.132.0.26

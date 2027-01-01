@@ -302,6 +302,16 @@
             ]
         },
         {
+            "trigger": "sk-ecdsa-sha2-nistp384@openssh.com",
+            "contents": "sk-ecdsa-sha2-nistp384@openssh.com",
+            "annotation": "key type",
+            "kind": [
+                "type",
+                "k",
+                "Key type"
+            ]
+        },
+        {
             "trigger": "sk-ssh-ed25519-cert-v01@openssh.com",
             "contents": "sk-ssh-ed25519-cert-v01@openssh.com",
             "annotation": "key type",

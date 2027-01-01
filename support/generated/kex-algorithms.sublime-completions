@@ -52,246 +52,6 @@
             ]
         },
         {
-            "trigger": "diffie-hellman-group-exchange-sha224@ssh.com",
-            "contents": "diffie-hellman-group-exchange-sha224@ssh.com",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group-exchange-sha256",
-            "contents": "diffie-hellman-group-exchange-sha256",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group-exchange-sha256",
-            "contents": "diffie-hellman-group-exchange-sha256",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group-exchange-sha256@ssh.com",
-            "contents": "diffie-hellman-group-exchange-sha256@ssh.com",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group-exchange-sha256@ssh.com",
-            "contents": "diffie-hellman-group-exchange-sha256@ssh.com",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group-exchange-sha384@ssh.com",
-            "contents": "diffie-hellman-group-exchange-sha384@ssh.com",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group-exchange-sha512@ssh.com",
-            "contents": "diffie-hellman-group-exchange-sha512@ssh.com",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group-exchange-sha512@ssh.com",
-            "contents": "diffie-hellman-group-exchange-sha512@ssh.com",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group1-sha256",
-            "contents": "diffie-hellman-group1-sha256",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group14-sha224@ssh.com",
-            "contents": "diffie-hellman-group14-sha224@ssh.com",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group14-sha256",
-            "contents": "diffie-hellman-group14-sha256",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group14-sha256@ssh.com",
-            "contents": "diffie-hellman-group14-sha256@ssh.com",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group15-sha256",
-            "contents": "diffie-hellman-group15-sha256",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group15-sha256@ssh.com",
-            "contents": "diffie-hellman-group15-sha256@ssh.com",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group15-sha384@ssh.com",
-            "contents": "diffie-hellman-group15-sha384@ssh.com",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group15-sha512",
-            "contents": "diffie-hellman-group15-sha512",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group16-sha256",
-            "contents": "diffie-hellman-group16-sha256",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group16-sha384@ssh.com",
-            "contents": "diffie-hellman-group16-sha384@ssh.com",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group16-sha512",
-            "contents": "diffie-hellman-group16-sha512",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group16-sha512@ssh.com",
-            "contents": "diffie-hellman-group16-sha512@ssh.com",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group17-sha512",
-            "contents": "diffie-hellman-group17-sha512",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group18-sha512",
-            "contents": "diffie-hellman-group18-sha512",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman-group18-sha512@ssh.com",
-            "contents": "diffie-hellman-group18-sha512@ssh.com",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
-            "trigger": "diffie-hellman_group17-sha512",
-            "contents": "diffie-hellman_group17-sha512",
-            "annotation": "kex",
-            "kind": [
-                "function",
-                "k",
-                "Kex Algm"
-            ]
-        },
-        {
             "trigger": "ecdh-nistp256-kyber-512r3-sha256-d00@openquantumsafe.org",
             "contents": "ecdh-nistp256-kyber-512r3-sha256-d00@openquantumsafe.org",
             "annotation": "kex",
@@ -983,6 +743,94 @@
             "details": "Deprecated"
         },
         {
+            "trigger": "diffie-hellman-group-exchange-sha224@ssh.com",
+            "contents": "diffie-hellman-group-exchange-sha224@ssh.com",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group-exchange-sha256",
+            "contents": "diffie-hellman-group-exchange-sha256",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group-exchange-sha256",
+            "contents": "diffie-hellman-group-exchange-sha256",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group-exchange-sha256@ssh.com",
+            "contents": "diffie-hellman-group-exchange-sha256@ssh.com",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group-exchange-sha256@ssh.com",
+            "contents": "diffie-hellman-group-exchange-sha256@ssh.com",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group-exchange-sha384@ssh.com",
+            "contents": "diffie-hellman-group-exchange-sha384@ssh.com",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group-exchange-sha512@ssh.com",
+            "contents": "diffie-hellman-group-exchange-sha512@ssh.com",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group-exchange-sha512@ssh.com",
+            "contents": "diffie-hellman-group-exchange-sha512@ssh.com",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
             "trigger": "diffie-hellman-group1-sha1",
             "contents": "diffie-hellman-group1-sha1",
             "annotation": "deprecated kex",
@@ -994,8 +842,184 @@
             "details": "Deprecated"
         },
         {
+            "trigger": "diffie-hellman-group1-sha256",
+            "contents": "diffie-hellman-group1-sha256",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
             "trigger": "diffie-hellman-group14-sha1",
             "contents": "diffie-hellman-group14-sha1",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group14-sha224@ssh.com",
+            "contents": "diffie-hellman-group14-sha224@ssh.com",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group14-sha256",
+            "contents": "diffie-hellman-group14-sha256",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group14-sha256@ssh.com",
+            "contents": "diffie-hellman-group14-sha256@ssh.com",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group15-sha256",
+            "contents": "diffie-hellman-group15-sha256",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group15-sha256@ssh.com",
+            "contents": "diffie-hellman-group15-sha256@ssh.com",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group15-sha384@ssh.com",
+            "contents": "diffie-hellman-group15-sha384@ssh.com",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group15-sha512",
+            "contents": "diffie-hellman-group15-sha512",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group16-sha256",
+            "contents": "diffie-hellman-group16-sha256",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group16-sha384@ssh.com",
+            "contents": "diffie-hellman-group16-sha384@ssh.com",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group16-sha512",
+            "contents": "diffie-hellman-group16-sha512",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group16-sha512@ssh.com",
+            "contents": "diffie-hellman-group16-sha512@ssh.com",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group17-sha512",
+            "contents": "diffie-hellman-group17-sha512",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group18-sha512",
+            "contents": "diffie-hellman-group18-sha512",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman-group18-sha512@ssh.com",
+            "contents": "diffie-hellman-group18-sha512@ssh.com",
+            "annotation": "deprecated kex",
+            "kind": [
+                "function",
+                "k",
+                "Kex Algm"
+            ],
+            "details": "Deprecated"
+        },
+        {
+            "trigger": "diffie-hellman_group17-sha512",
+            "contents": "diffie-hellman_group17-sha512",
             "annotation": "deprecated kex",
             "kind": [
                 "function",

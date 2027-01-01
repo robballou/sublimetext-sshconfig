@@ -63,6 +63,8 @@ key type: sk-ecdsa-sha2-nistp256-cert-v01@openssh.com
 #         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.type.key-type.ssh.crypto
 key type: sk-ecdsa-sha2-nistp256@openssh.com
 #         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.type.key-type.ssh.crypto
+key type: sk-ecdsa-sha2-nistp384@openssh.com
+#         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.type.key-type.ssh.crypto
 key type: sk-ssh-ed25519-cert-v01@openssh.com
 #         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.type.key-type.ssh.crypto
 key type: sk-ssh-ed25519@openssh.com
@@ -417,54 +419,6 @@ kex: curve448-sha512
 #    ^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
 kex: curve448-sha512@libssh.org
 #    ^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group-exchange-sha224@ssh.com
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group-exchange-sha256
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group-exchange-sha256
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group-exchange-sha256@ssh.com
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group-exchange-sha256@ssh.com
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group-exchange-sha384@ssh.com
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group-exchange-sha512@ssh.com
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group-exchange-sha512@ssh.com
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group1-sha256
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group14-sha224@ssh.com
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group14-sha256
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group14-sha256@ssh.com
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group15-sha256
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group15-sha256@ssh.com
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group15-sha384@ssh.com
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group15-sha512
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group16-sha256
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group16-sha384@ssh.com
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group16-sha512
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group16-sha512@ssh.com
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group17-sha512
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group18-sha512
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman-group18-sha512@ssh.com
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
-kex: diffie-hellman_group17-sha512
-#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
 kex: ecdh-nistp256-kyber-512r3-sha256-d00@openquantumsafe.org
 #    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
 kex: ecdh-nistp384-kyber-768r3-sha384-d00@openquantumsafe.org
@@ -603,10 +557,58 @@ kex: x25519-kyber512-sha512@aws.amazon.com
 #    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ support.function.kex-algorithm.ssh.crypto
 kex: diffie-hellman-group-exchange-sha1
 #    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group-exchange-sha224@ssh.com
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group-exchange-sha256
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group-exchange-sha256
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group-exchange-sha256@ssh.com
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group-exchange-sha256@ssh.com
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group-exchange-sha384@ssh.com
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group-exchange-sha512@ssh.com
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group-exchange-sha512@ssh.com
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
 kex: diffie-hellman-group1-sha1
 #    ^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group1-sha256
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
 kex: diffie-hellman-group14-sha1
 #    ^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group14-sha224@ssh.com
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group14-sha256
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group14-sha256@ssh.com
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group15-sha256
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group15-sha256@ssh.com
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group15-sha384@ssh.com
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group15-sha512
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group16-sha256
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group16-sha384@ssh.com
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group16-sha512
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group16-sha512@ssh.com
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group17-sha512
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group18-sha512
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman-group18-sha512@ssh.com
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
+kex: diffie-hellman_group17-sha512
+#    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
 kex: ecdh-sha2-1.2.840.10045.3.1.1
 #    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invalid.deprecated.kex-algorithm.ssh.crypto
 kex: ecdh-sha2-1.3.132.0.1
